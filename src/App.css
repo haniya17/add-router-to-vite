@@ -1,0 +1,22 @@
+nav ul {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  list-style-type: none;
+  background-color: rgb(255, 237, 145);
+  padding: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color:black
+}
+
+h1 {
+  text-align: center;
+  color: rgb(255, 237, 145);
+}
+
+body {
+  background-color: black;
+}
